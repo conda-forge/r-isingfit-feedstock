@@ -3,7 +3,7 @@
 
 package:
   name: r-isingfit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 18ab6a8d366fc8d1c4ff8305419b97b28503820ffd84dbc2d3ec1012e550b7df
 
 build:
-  number: 2
+  number: 3
   noarch: generic
 
   rpaths:
